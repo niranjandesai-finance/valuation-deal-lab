@@ -128,7 +128,7 @@
       ].concat(r.liquidity_shortfall ? [{ label: 'Revolver', data: [0].concat(r.rows.map((x) => x.revolver)), backgroundColor: COL.s3, borderColor: COL.surface, borderWidth: { top: 2 }, borderRadius: 2, maxBarThickness: 34 }] : []) },
       options: {
         maintainAspectRatio: false,
-        scales: { x: VDL.axis({ stacked: true, grid: { display: false }, ticks: { color: COL.ink2, font: { size: 10 } } }), y: VDL.axis({ stacked: true, ticks: { color: COL.muted, callback: (v) => F.crPlain(v) } }) },
+        scales: { x: VDL.axis({ stacked: true, grid: { display: false }, ticks: { color: COL.ink2, font: { size: 12 } } }), y: VDL.axis({ stacked: true, ticks: { color: COL.muted, callback: (v) => F.crPlain(v) } }) },
         plugins: { tooltip: { mode: 'index', intersect: false, callbacks: { label: (ctx) => `${ctx.dataset.label}: ${F.cr(ctx.parsed.y)}` } } },
       },
     });

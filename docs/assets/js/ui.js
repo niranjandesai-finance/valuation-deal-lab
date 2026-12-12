@@ -11,14 +11,12 @@
   const VDL = window.VDL = { D, E, tabs: {}, charts: {} };
 
   /* ---------------- Palette ---------------- */
-  // Categorical slots validated against surface #0f131c (lightness band,
-  // chroma, colour-vision separation, contrast). Status colours are reserved
-  // for pass / warn / fail and always ship with an icon and a label.
+  // Series hues are independent of pass, warning and failure states.
   const COL = VDL.COL = {
-    s1: '#3987e5', s2: '#d95926', s3: '#199e70', s4: '#c98500', s5: '#d55181',
-    neg: '#e66767', neutral: '#6b7a8f', ink: '#e6edf7', ink2: '#9fb0c3', muted: '#6b7a8f',
-    grid: 'rgba(255,255,255,0.06)', axis: 'rgba(255,255,255,0.16)', surface: '#0f131c',
-    good: '#0ca30c', warning: '#fab219', critical: '#d03b3b',
+    s1: '#225db4', s2: '#b15013', s3: '#007684', s4: '#7351b0', s5: '#ad3874',
+    neg: '#ae253a', neutral: '#556568', ink: '#192e30', ink2: '#425557', muted: '#556568',
+    grid: 'rgba(39,64,59,0.06)', axis: 'rgba(39,64,59,0.16)', surface: '#ffffff',
+    good: '#00653a', warning: '#844a00', critical: '#ae253a',
   };
   const MONO = '"SFMono-Regular", Consolas, "Cascadia Mono", "Liberation Mono", monospace';
 
@@ -127,7 +125,7 @@
       const v = exact !== null ? exact : Number(input.value);
       out.textContent = o.fmt(v);
       const p = Math.min(100, Math.max(0, ((v - o.min) / (o.max - o.min)) * 100));
-      input.style.background = `linear-gradient(90deg, #00f0ff ${p}%, rgba(255,255,255,0.10) ${p}%)`;
+      input.style.background = `linear-gradient(90deg, #204c43 ${p}%, rgba(39,64,59,0.10) ${p}%)`;
     };
     input.value = Math.min(o.max, Math.max(o.min, o.value));
     input.addEventListener('input', () => { exact = null; paint(); o.onInput(Number(input.value)); });
@@ -153,16 +151,16 @@
   if (window.Chart) {
     Chart.defaults.color = COL.ink2;
     Chart.defaults.font.family = '-apple-system, "Segoe UI", system-ui, sans-serif';
-    Chart.defaults.font.size = 11;
+    Chart.defaults.font.size = 12;
     Chart.defaults.animation = false;
     Chart.defaults.plugins.legend.display = false;
-    Chart.defaults.plugins.tooltip.backgroundColor = '#0b0e15';
-    Chart.defaults.plugins.tooltip.borderColor = 'rgba(0,240,255,0.25)';
+    Chart.defaults.plugins.tooltip.backgroundColor = '#ffffff';
+    Chart.defaults.plugins.tooltip.borderColor = 'rgba(32,76,67,0.25)';
     Chart.defaults.plugins.tooltip.borderWidth = 1;
     Chart.defaults.plugins.tooltip.titleColor = COL.ink;
     Chart.defaults.plugins.tooltip.bodyColor = COL.ink2;
     Chart.defaults.plugins.tooltip.padding = 10;
-    Chart.defaults.plugins.tooltip.bodyFont = { family: MONO, size: 11 };
+    Chart.defaults.plugins.tooltip.bodyFont = { family: MONO, size: 13 };
     Chart.defaults.plugins.tooltip.displayColors = false;
 
     // Value labels on bars (ink text, never the series colour).
@@ -243,7 +241,7 @@
   VDL.axis = (o = {}) => Object.assign({
     grid: { color: COL.grid, drawTicks: false },
     border: { color: COL.axis },
-    ticks: { color: COL.muted, padding: 6, font: { family: MONO, size: 10 } },
+    ticks: { color: COL.muted, padding: 6, font: { family: MONO, size: 12 } },
   }, o);
 
   /**
@@ -271,7 +269,7 @@
         layout: { padding: { top: 18 } },
         scales: {
           x: VDL.axis({ grid: { display: false }, ticks: { color: COL.ink2, font: { size: 10.5 }, maxRotation: 0, autoSkip: false } }),
-          y: VDL.axis({ ticks: { color: COL.muted, font: { family: MONO, size: 10 }, callback: (v) => fmt(v) } }),
+          y: VDL.axis({ ticks: { color: COL.muted, font: { family: MONO, size: 12 }, callback: (v) => fmt(v) } }),
         },
         plugins: {
           valueLabels: { fmt: (_d, i) => (w.kinds[i] === 'total' ? fmt(w.values[i]) : (w.values[i] >= 0 ? '+' : '−') + fmt(Math.abs(w.values[i])).replace('−', '')) },

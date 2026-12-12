@@ -95,7 +95,7 @@
       data: { labels: fyLabels, datasets: [{ data: r.rows.map((x) => x.fcff), backgroundColor: COL.s1, borderRadius: 3, maxBarThickness: 30 }] },
       options: {
         maintainAspectRatio: false,
-        scales: { x: VDL.axis({ grid: { display: false }, ticks: { color: COL.ink2, font: { size: 10 }, maxRotation: 0 } }), y: VDL.axis({ ticks: { color: COL.muted, callback: (v) => F.crPlain(v) } }) },
+        scales: { x: VDL.axis({ grid: { display: false }, ticks: { color: COL.ink2, font: { size: 12 }, maxRotation: 0 } }), y: VDL.axis({ ticks: { color: COL.muted, callback: (v) => F.crPlain(v) } }) },
         plugins: { tooltip: { callbacks: { label: (ctx) => { const x = r.rows[ctx.dataIndex]; return [`FCFF ${F.cr(x.fcff)}`, `Revenue ${F.cr(x.revenue)} (${F.spct(x.growth)})`, `EBIT margin ${F.pct(x.ebit_margin)}`, `Present value ${F.cr(x.pv_fcff)}`]; } } } },
       },
     });

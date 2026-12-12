@@ -24,8 +24,8 @@
 
     $('memo-page').innerHTML = `
       <div class="memo-head">
-        <div><div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#4a5568">Valuation memo · ${VDL.esc(VDL.sectorName[c.sector])}</div>
-          <h2>${VDL.esc(c.name)} <span style="font-weight:400;color:#4a5568">(${VDL.esc(c.ticker)})</span></h2></div>
+        <div><div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#516466">Valuation memo · ${VDL.esc(VDL.sectorName[c.sector])}</div>
+          <h2>${VDL.esc(c.name)} <span style="font-weight:400;color:#516466">(${VDL.esc(c.ticker)})</span></h2></div>
         <div class="meta">Valuation date ${F.date(D.meta.valuation_date)}<br>Valuation &amp; Deal Lab · Niranjan Desai</div>
       </div>
       <div class="memo-kpis">

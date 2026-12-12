@@ -7,17 +7,19 @@
 <meta name="description" content="An investment-banking valuation platform on real Indian large-cap data: cost of capital, DCF with reverse DCF, trading comps, LBO, M&amp;A accretion/dilution and a football field. Every number is produced by a tested engine and re-verified in your browser." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2305070b'/%3E%3Crect x='14' y='22' width='48' height='13' rx='4' fill='%2300f0ff'/%3E%3Crect x='32' y='44' width='54' height='13' rx='4' fill='%235aa8ff'/%3E%3Crect x='22' y='66' width='40' height='13' rx='4' fill='%238b7bff'/%3E%3Cline x1='50' y1='12' x2='50' y2='88' stroke='%23ff2ec4' stroke-width='5' stroke-dasharray='9 7' stroke-linecap='round'/%3E%3C/svg%3E" />
 <link rel="stylesheet" href="assets/css/style.css" />
+<link rel="stylesheet" href="workspace.css">
 </head>
 <body>
+<a class="library-link" href="/#projects">← Project library &nbsp; · &nbsp; Niranjan Desai</a>
 <div class="boot" id="boot" role="status" aria-live="polite">
-  <svg class="boot-mark" viewBox="0 0 92 56" aria-hidden="true" focusable="false"><defs><linearGradient id="bm-boot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient></defs><rect x="6" y="6" width="52" height="10" rx="3" fill="url(#bm-boot)"/><rect x="26" y="23" width="56" height="10" rx="3" fill="url(#bm-boot)"/><rect x="16" y="40" width="40" height="10" rx="3" fill="url(#bm-boot)"/><line x1="46" y1="1" x2="46" y2="55" stroke="#ff2ec4" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/></svg>
+  <svg class="boot-mark" viewBox="0 0 92 56" aria-hidden="true" focusable="false"><defs><linearGradient id="bm-boot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#204c43"/><stop offset="1" stop-color="#524179"/></linearGradient></defs><rect x="6" y="6" width="52" height="10" rx="3" fill="url(#bm-boot)"/><rect x="26" y="23" width="56" height="10" rx="3" fill="url(#bm-boot)"/><rect x="16" y="40" width="40" height="10" rx="3" fill="url(#bm-boot)"/><line x1="46" y1="1" x2="46" y2="55" stroke="#884634" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/></svg>
   <span class="boot-label" id="boot-label">Loading valuation data…</span>
 </div>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 
 <header class="app-header">
   <div class="brand">
-    <svg class="brand-mark" viewBox="0 0 92 56" aria-hidden="true" focusable="false"><defs><linearGradient id="bm-head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#8b7bff"/></linearGradient></defs><rect x="6" y="6" width="52" height="10" rx="3" fill="url(#bm-head)"/><rect x="26" y="23" width="56" height="10" rx="3" fill="url(#bm-head)" opacity="0.82"/><rect x="16" y="40" width="40" height="10" rx="3" fill="url(#bm-head)" opacity="0.64"/><line x1="46" y1="1" x2="46" y2="55" stroke="#ff2ec4" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/></svg>
+    <svg class="brand-mark" viewBox="0 0 92 56" aria-hidden="true" focusable="false"><defs><linearGradient id="bm-head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#204c43"/><stop offset="1" stop-color="#524179"/></linearGradient></defs><rect x="6" y="6" width="52" height="10" rx="3" fill="url(#bm-head)"/><rect x="26" y="23" width="56" height="10" rx="3" fill="url(#bm-head)" opacity="0.82"/><rect x="16" y="40" width="40" height="10" rx="3" fill="url(#bm-head)" opacity="0.64"/><line x1="46" y1="1" x2="46" y2="55" stroke="#884634" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/></svg>
     <div>
       <h1>Valuation &amp; Deal Lab</h1>
       <div class="sub">DCF · Comps · LBO · M&amp;A on Indian large caps · prices as of <span class="as-of" id="as-of">–</span></div>
@@ -26,7 +28,7 @@
   <div class="header-tools">
     <label class="sr-only" for="company-select">Company</label>
     <select class="company-select" id="company-select"></select>
-    <button type="button" class="btn signature" id="open-memo" title="A print-ready one-page valuation summary for the selected company">Valuation Memo ↗</button>
+    <button type="button" class="btn signature" id="open-memo" title="A print-ready one-page valuation summary for the selected company">Valuation Memo →</button>
     <span class="live-badge" title="Fundamentals and prices are fetched by a scheduled pipeline; every number is recomputed by a tested engine">REAL DATA · TESTED ENGINE</span>
   </div>
 </header>
@@ -85,5 +87,6 @@
 <script src="assets/js/tabs/integrity.js"></script>
 <script src="assets/js/memo.js"></script>
 <script src="assets/js/app.js"></script>
+<script src="chart-access.js"></script>
 </body>
 </html>
