@@ -503,7 +503,7 @@
    "Taxes Refund Paid": -43372000000.0
   }
  },
- "fetched_utc": "2026-11-25T21:56:02Z",
+ "fetched_utc": "2026-12-18T17:49:03Z",
  "income": {
   "2022-03-31": {
    "Total Other Finance Cost": 569000000.0
@@ -518,8 +518,8 @@
    "Diluted Average Shares": 314402574.0,
    "Diluted EPS": 262.84,
    "Diluted NI Availto Com Stockholders": 82637000000.0,
+   "Dividend Per Share": 90.0,
    "EBIT": 106905000000.0,
-   "EBITDA": 155365000000.0,
    "General And Administrative Expense": 714000000.0,
    "Gross Profit": 232833000000.0,
    "Interest Expense": 2523000000.0,
@@ -556,7 +556,7 @@
    "Tax Provision": 21745000000.0,
    "Tax Rate For Calcs": 0.208321,
    "Total Expenses": 1055018000000.0,
-   "Total Revenue": 1137648000000.0,
+   "Total Revenue": 1184099000000.0,
    "Total Unusual Items": 18817000000.0,
    "Total Unusual Items Excluding Goodwill": 18817000000.0
   },
@@ -570,8 +570,8 @@
    "Diluted Average Shares": 314402574.0,
    "Diluted EPS": 429.01,
    "Diluted NI Availto Com Stockholders": 134882000000.0,
+   "Dividend Per Share": 125.0,
    "EBIT": 176181000000.0,
-   "EBITDA": 228739000000.0,
    "General And Administrative Expense": 840000000.0,
    "Gross Profit": 308725000000.0,
    "Interest Expense": 1936000000.0,
@@ -608,7 +608,7 @@
    "Tax Provision": 39363000000.0,
    "Tax Rate For Calcs": 0.225906,
    "Total Expenses": 1230782000000.0,
-   "Total Revenue": 1364838000000.0,
+   "Total Revenue": 1418582000000.0,
    "Total Unusual Items": 35906000000.0,
    "Total Unusual Items Excluding Goodwill": 35906000000.0
   },
@@ -622,8 +622,8 @@
    "Diluted Average Shares": 314402574.0,
    "Diluted EPS": 461.2,
    "Diluted NI Availto Com Stockholders": 145002000000.0,
+   "Dividend Per Share": 135.0,
    "EBIT": 198142000000.0,
-   "EBITDA": 254224000000.0,
    "General And Administrative Expense": 888000000.0,
    "Gross Profit": 338377000000.0,
    "Interest Expense": 1942000000.0,
@@ -660,7 +660,7 @@
    "Tax Provision": 51198000000.0,
    "Tax Rate For Calcs": 0.260948,
    "Total Expenses": 1328532000000.0,
-   "Total Revenue": 1474686000000.0,
+   "Total Revenue": 1529130000000.0,
    "Total Unusual Items": 44616000000.0,
    "Total Unusual Items Excluding Goodwill": 44616000000.0
   },
@@ -674,8 +674,8 @@
    "Diluted Average Shares": 314402574.0,
    "Diluted EPS": 466.9,
    "Diluted NI Availto Com Stockholders": 146795000000.0,
+   "Dividend Per Share": 140.0,
    "EBIT": 193572000000.0,
-   "EBITDA": 260989000000.0,
    "General And Administrative Expense": 964000000.0,
    "Gross Profit": 380223000000.0,
    "Interest Expense": 2387000000.0,
@@ -712,21 +712,21 @@
    "Tax Provision": 44390000000.0,
    "Tax Rate For Calcs": 0.232183,
    "Total Expenses": 1623057000000.0,
-   "Total Revenue": 1770941000000.0,
+   "Total Revenue": 1833160000000.0,
    "Total Unusual Items": 36667000000.0,
    "Total Unusual Items Excluding Goodwill": 36667000000.0
   }
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 14200.0,
+  "currentPrice": 13576.0,
   "financialCurrency": "INR",
   "industry": "Auto Manufacturers",
   "longName": "Maruti Suzuki India Limited",
-  "previousClose": 14010.0,
+  "previousClose": 13507.0,
   "sector": "Consumer Cyclical",
   "sharesOutstanding": 314402574,
-  "trailingEps": 427.82
+  "trailingEps": 427.83
  },
  "q_balance": {
   "2025-03-31": {
@@ -946,16 +946,11 @@
  },
  "q_income": {
   "2025-06-30": {
-   "Basic Average Shares": 314408887.0,
-   "Basic EPS": 120.62,
    "Cost Of Revenue": 272728000000.0,
    "Depreciation And Amortization In Income Statement": 15560000000.0,
    "Depreciation Income Statement": 15560000000.0,
-   "Diluted Average Shares": 314408887.0,
-   "Diluted EPS": 120.62,
    "Diluted NI Availto Com Stockholders": 37924000000.0,
    "EBIT": 49903000000.0,
-   "EBITDA": 65463000000.0,
    "Interest Expense": 468000000.0,
    "Interest Expense Non Operating": 468000000.0,
    "Minority Interests": 0.0,
@@ -981,11 +976,15 @@
    "Tax Rate For Calcs": 0.232851
   },
   "2025-09-30": {
+   "Basic Average Shares": 314401051.0,
+   "Basic EPS": 106.52,
+   "Diluted Average Shares": 314401051.0,
+   "Diluted EPS": 106.52,
    "Gross Profit": 112521000000.0,
    "Operating Expense": 78691000000.0,
    "Operating Revenue": 416487000000.0,
    "Total Expenses": 382657000000.0,
-   "Total Revenue": 416487000000.0
+   "Total Revenue": 423442000000.0
   },
   "2025-12-31": {
    "Basic Average Shares": 314402658.0,
@@ -997,7 +996,6 @@
    "Diluted EPS": 123.38,
    "Diluted NI Availto Com Stockholders": 38791000000.0,
    "EBIT": 49790000000.0,
-   "EBITDA": 67136000000.0,
    "Gross Profit": 113177000000.0,
    "Interest Expense": 617000000.0,
    "Interest Expense Non Operating": 617000000.0,
@@ -1025,7 +1023,7 @@
    "Tax Provision": 10382000000.0,
    "Tax Rate For Calcs": 0.211132,
    "Total Expenses": 436987000000.0,
-   "Total Revenue": 475372000000.0
+   "Total Revenue": 499041000000.0
   },
   "2026-03-31": {
    "Basic Average Shares": 314401100.0,
@@ -1037,7 +1035,6 @@
    "Diluted EPS": 116.38,
    "Diluted NI Availto Com Stockholders": 36590000000.0,
    "EBIT": 49914000000.0,
-   "EBITDA": 67395000000.0,
    "Gross Profit": 131697000000.0,
    "Interest Expense": 730000000.0,
    "Interest Expense Non Operating": 730000000.0,
@@ -1065,7 +1062,7 @@
    "Tax Provision": 12594000000.0,
    "Tax Rate For Calcs": 0.256059,
    "Total Expenses": 471573000000.0,
-   "Total Revenue": 515675000000.0
+   "Total Revenue": 524625000000.0
   },
   "2026-06-30": {
    "Basic Average Shares": 314412113.0,
@@ -1077,7 +1074,6 @@
    "Diluted EPS": 109.63,
    "Diluted NI Availto Com Stockholders": 34469000000.0,
    "EBIT": 45047000000.0,
-   "EBITDA": 62850000000.0,
    "Gross Profit": 115020000000.0,
    "Interest Expense": 635000000.0,
    "Interest Expense Non Operating": 635000000.0,
@@ -1105,7 +1101,7 @@
    "Tax Provision": 9943000000.0,
    "Tax Rate For Calcs": 0.223881,
    "Total Expenses": 491752000000.0,
-   "Total Revenue": 517082000000.0
+   "Total Revenue": 524698000000.0
   },
   "2026-09-30": {
    "Basic Average Shares": 314393167.0,
@@ -1117,7 +1113,6 @@
    "Diluted EPS": 78.44,
    "Diluted NI Availto Com Stockholders": 24661000000.0,
    "EBIT": 32868000000.0,
-   "EBITDA": 52467000000.0,
    "Gross Profit": 120600000000.0,
    "Interest Expense": 677000000.0,
    "Interest Expense Non Operating": 677000000.0,
@@ -1145,7 +1140,7 @@
    "Tax Provision": 7530000000.0,
    "Tax Rate For Calcs": 0.233916,
    "Total Expenses": 496881000000.0,
-   "Total Revenue": 524923000000.0
+   "Total Revenue": 533555000000.0
   }
  },
  "symbol": "MARUTI.NS",

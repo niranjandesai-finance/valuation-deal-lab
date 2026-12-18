@@ -523,7 +523,7 @@
    "Taxes Refund Paid": -143840000000.0
   }
  },
- "fetched_utc": "2026-11-25T21:55:29Z",
+ "fetched_utc": "2026-12-18T17:48:30Z",
  "income": {
   "2023-03-31": {
    "Basic Average Shares": 3659051373.0,
@@ -534,8 +534,8 @@
    "Diluted Average Shares": 3659051373.0,
    "Diluted EPS": 115.19,
    "Diluted NI Availto Com Stockholders": 421470000000.0,
+   "Dividend Per Share": 115.0,
    "EBIT": 576860000000.0,
-   "EBITDA": 627080000000.0,
    "General And Administrative Expense": 235830000000.0,
    "Gross Profit": 1056990000000.0,
    "Interest Expense": 7790000000.0,
@@ -583,8 +583,8 @@
    "Diluted Average Shares": 3646851755.0,
    "Diluted EPS": 125.88,
    "Diluted NI Availto Com Stockholders": 459080000000.0,
+   "Dividend Per Share": 55.0,
    "EBIT": 627750000000.0,
-   "EBITDA": 677600000000.0,
    "General And Administrative Expense": 180810000000.0,
    "Gross Profit": 1080220000000.0,
    "Interest Expense": 7780000000.0,
@@ -632,8 +632,8 @@
    "Diluted Average Shares": 3618087518.0,
    "Diluted EPS": 134.19,
    "Diluted NI Availto Com Stockholders": 485530000000.0,
+   "Dividend Per Share": 60.0,
    "EBIT": 661270000000.0,
-   "EBITDA": 713690000000.0,
    "General And Administrative Expense": 140600000000.0,
    "Gross Profit": 1096410000000.0,
    "Interest Expense": 7960000000.0,
@@ -682,8 +682,8 @@
    "Diluted Average Shares": 3618087518.0,
    "Diluted EPS": 136.01,
    "Diluted NI Availto Com Stockholders": 492100000000.0,
+   "Dividend Per Share": 64.0,
    "EBIT": 667140000000.0,
-   "EBITDA": 722740000000.0,
    "General And Administrative Expense": 174370000000.0,
    "Gross Profit": 1204180000000.0,
    "Interest Expense": 12270000000.0,
@@ -726,11 +726,11 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 2517.3,
+  "currentPrice": 2540.0,
   "financialCurrency": "INR",
   "industry": "Information Technology Services",
   "longName": "Tata Consultancy Services Limited",
-  "previousClose": 2460.0,
+  "previousClose": 2495.0,
   "sector": "Technology",
   "sharesOutstanding": null,
   "trailingEps": 142.66
@@ -1139,17 +1139,15 @@
   }
  },
  "q_income": {
+  "2025-03-31": {
+   "Dividend Per Share": 30.0
+  },
   "2025-06-30": {
-   "Basic Average Shares": 3618087518.0,
-   "Basic EPS": 35.27,
    "Cost Of Revenue": 352990000000.0,
    "Depreciation And Amortization In Income Statement": 13610000000.0,
    "Depreciation Income Statement": 13610000000.0,
-   "Diluted Average Shares": 3618087518.0,
-   "Diluted EPS": 35.27,
    "Diluted NI Availto Com Stockholders": 127600000000.0,
    "EBIT": 171740000000.0,
-   "EBITDA": 185350000000.0,
    "General And Administrative Expense": 38590000000.0,
    "Gross Profit": 281380000000.0,
    "Interest Expense": 1950000000.0,
@@ -1184,10 +1182,17 @@
    "Tax Provision": 41600000000.0,
    "Tax Rate For Calcs": 0.245009,
    "Total Expenses": 478980000000.0,
-   "Total Revenue": 634370000000.0,
    "Total Unusual Items": 1220000000.0,
    "Total Unusual Items Excluding Goodwill": 1220000000.0,
    "Write Off": 250000000.0
+  },
+  "2025-09-30": {
+   "Basic Average Shares": 3618519628.0,
+   "Basic EPS": 33.37,
+   "Diluted Average Shares": 3618519628.0,
+   "Diluted EPS": 33.37,
+   "Dividend Per Share": 11.0,
+   "Total Revenue": 657990000000.0
   },
   "2025-12-31": {
    "Basic Average Shares": 3618087518.0,
@@ -1199,7 +1204,6 @@
    "Diluted EPS": 29.45,
    "Diluted NI Availto Com Stockholders": 106570000000.0,
    "EBIT": 146160000000.0,
-   "EBITDA": 159960000000.0,
    "General And Administrative Expense": 44660000000.0,
    "Gross Profit": 304590000000.0,
    "Interest Expense": 5380000000.0,
@@ -1248,8 +1252,8 @@
    "Diluted Average Shares": 3615709014.0,
    "Diluted EPS": 37.94,
    "Diluted NI Availto Com Stockholders": 137180000000.0,
+   "Dividend Per Share": 31.0,
    "EBIT": 186270000000.0,
-   "EBITDA": 200330000000.0,
    "Gross Profit": 291110000000.0,
    "Interest Expense": 2650000000.0,
    "Interest Expense Non Operating": 2650000000.0,
@@ -1293,7 +1297,6 @@
    "Diluted EPS": 36.9,
    "Diluted NI Availto Com Stockholders": 133490000000.0,
    "EBIT": 182170000000.0,
-   "EBITDA": 194560000000.0,
    "General And Administrative Expense": 53950000000.0,
    "Gross Profit": 323640000000.0,
    "Interest Expense": 2730000000.0,
@@ -1342,8 +1345,8 @@
    "Diluted Average Shares": 3618451916.0,
    "Diluted EPS": 38.37,
    "Diluted NI Availto Com Stockholders": 138840000000.0,
+   "Dividend Per Share": 12.0,
    "EBIT": 188900000000.0,
-   "EBITDA": 201520000000.0,
    "Gross Profit": 299460000000.0,
    "Interest Expense": 2520000000.0,
    "Interest Expense Non Operating": 2520000000.0,

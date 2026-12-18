@@ -531,7 +531,7 @@
    "Taxes Refund Paid": -8217400000.0
   }
  },
- "fetched_utc": "2026-11-25T21:55:44Z",
+ "fetched_utc": "2026-12-18T17:48:46Z",
  "income": {
   "2022-03-31": {
    "Restructuring And Mergern Acquisition": 9800000.0,
@@ -546,8 +546,8 @@
    "Diluted Average Shares": 240868296.0,
    "Diluted EPS": 96.39,
    "Diluted NI Availto Com Stockholders": 23217700000.0,
+   "Dividend Per Share": 72.0,
    "EBIT": 31984800000.0,
-   "EBITDA": 34243900000.0,
    "General And Administrative Expense": 136000000.0,
    "Gross Profit": 63432700000.0,
    "Interest Expense": 1657100000.0,
@@ -585,7 +585,7 @@
    "Tax Rate For Calcs": 0.2367,
    "Total Expenses": 133743100000.0,
    "Total Other Finance Cost": 33900000.0,
-   "Total Revenue": 159849000000.0,
+   "Total Revenue": 163005500000.0,
    "Total Unusual Items": 4129200000.0,
    "Total Unusual Items Excluding Goodwill": 4129200000.0,
    "Write Off": 55900000.0
@@ -600,8 +600,8 @@
    "Diluted Average Shares": 240868296.0,
    "Diluted EPS": 88.84,
    "Diluted NI Availto Com Stockholders": 21398100000.0,
+   "Dividend Per Share": 73.5,
    "EBIT": 30756100000.0,
-   "EBITDA": 33760700000.0,
    "General And Administrative Expense": 229100000.0,
    "Gross Profit": 69980900000.0,
    "Interest Expense": 1621400000.0,
@@ -639,7 +639,7 @@
    "Tax Rate For Calcs": 0.2673,
    "Total Expenses": 136768300000.0,
    "Total Other Finance Cost": 18600000.0,
-   "Total Revenue": 165462100000.0,
+   "Total Revenue": 167692700000.0,
    "Total Unusual Items": 227200000.0,
    "Total Unusual Items Excluding Goodwill": 227200000.0,
    "Write Off": 0.0
@@ -654,8 +654,8 @@
    "Diluted Average Shares": 240868296.0,
    "Diluted EPS": 90.45,
    "Diluted NI Availto Com Stockholders": 21787300000.0,
+   "Dividend Per Share": 75.0,
    "EBIT": 30627700000.0,
-   "EBITDA": 33761100000.0,
    "General And Administrative Expense": 187000000.0,
    "Gross Profit": 68613700000.0,
    "Interest Expense": 1362000000.0,
@@ -694,7 +694,7 @@
    "Tax Rate For Calcs": 0.255832,
    "Total Expenses": 146612100000.0,
    "Total Other Finance Cost": 26000000.0,
-   "Total Revenue": 175350200000.0,
+   "Total Revenue": 179426700000.0,
    "Total Unusual Items": 578000000.0,
    "Total Unusual Items Excluding Goodwill": 578000000.0
   },
@@ -708,8 +708,8 @@
    "Diluted Average Shares": 240868296.0,
    "Diluted EPS": 105.18,
    "Diluted NI Availto Com Stockholders": 25334900000.0,
+   "Dividend Per Share": 90.5,
    "EBIT": 33985300000.0,
-   "EBITDA": 37353600000.0,
    "General And Administrative Expense": 214600000.0,
    "Gross Profit": 76596600000.0,
    "Interest Expense": 1097500000.0,
@@ -748,18 +748,18 @@
    "Tax Rate For Calcs": 0.2266,
    "Total Expenses": 156501700000.0,
    "Total Other Finance Cost": 30100000.0,
-   "Total Revenue": 188582100000.0,
+   "Total Revenue": 191515900000.0,
    "Total Unusual Items": 508700000.0,
    "Total Unusual Items Excluding Goodwill": 508700000.0
   }
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 5076.2,
+  "currentPrice": 4898.2,
   "financialCurrency": "INR",
   "industry": "Packaged Foods",
   "longName": "Britannia Industries Limited",
-  "previousClose": 4830.7,
+  "previousClose": 4880.0,
   "sector": "Consumer Defensive",
   "sharesOutstanding": 240868296,
   "trailingEps": 110.87
@@ -996,16 +996,11 @@
    "Total Unusual Items Excluding Goodwill": 0.0
   },
   "2025-06-30": {
-   "Basic Average Shares": 240851064.0,
-   "Basic EPS": 21.62,
    "Cost Of Revenue": 27591000000.0,
    "Depreciation And Amortization In Income Statement": 820400000.0,
    "Depreciation Income Statement": 820400000.0,
-   "Diluted Average Shares": 240851064.0,
-   "Diluted EPS": 21.62,
    "Diluted NI Availto Com Stockholders": 5207200000.0,
    "EBIT": 7271700000.0,
-   "EBITDA": 8092100000.0,
    "Gross Profit": 17757600000.0,
    "Interest Expense": 261500000.0,
    "Interest Expense Non Operating": 261500000.0,
@@ -1034,9 +1029,15 @@
    "Tax Provision": 1808900000.0,
    "Tax Rate For Calcs": 0.258038,
    "Total Expenses": 38598500000.0,
-   "Total Revenue": 45348600000.0,
    "Total Unusual Items": 0.0,
    "Total Unusual Items Excluding Goodwill": 0.0
+  },
+  "2025-09-30": {
+   "Basic Average Shares": 240879647.0,
+   "Basic EPS": 27.17,
+   "Diluted Average Shares": 240879647.0,
+   "Diluted EPS": 27.17,
+   "Total Revenue": 48406300000.0
   },
   "2025-12-31": {
    "Basic Average Shares": 240864329.0,
@@ -1048,7 +1049,6 @@
    "Diluted EPS": 28.23,
    "Diluted NI Availto Com Stockholders": 6799600000.0,
    "EBIT": 9522800000.0,
-   "EBITDA": 10367900000.0,
    "Gross Profit": 20654100000.0,
    "Interest Expense": 332500000.0,
    "Interest Expense Non Operating": 332500000.0,
@@ -1077,7 +1077,7 @@
    "Tax Provision": 2368900000.0,
    "Tax Rate For Calcs": 0.257761,
    "Total Expenses": 39897500000.0,
-   "Total Revenue": 48852300000.0,
+   "Total Revenue": 49698200000.0,
    "Total Unusual Items": 0.0,
    "Total Unusual Items Excluding Goodwill": 0.0
   },
@@ -1091,7 +1091,6 @@
    "Diluted EPS": 28.16,
    "Diluted NI Availto Com Stockholders": 6783400000.0,
    "EBIT": 8037900000.0,
-   "EBITDA": 8890200000.0,
    "Gross Profit": 19548900000.0,
    "Interest Expense": 186800000.0,
    "Interest Expense Non Operating": 186800000.0,
@@ -1120,7 +1119,7 @@
    "Tax Provision": 1054300000.0,
    "Tax Rate For Calcs": 0.134287,
    "Total Expenses": 39183100000.0,
-   "Total Revenue": 46859500000.0,
+   "Total Revenue": 47189200000.0,
    "Total Unusual Items": 0.0,
    "Total Unusual Items Excluding Goodwill": 0.0
   },
@@ -1134,7 +1133,6 @@
    "Diluted EPS": 24.55,
    "Diluted NI Availto Com Stockholders": 5913500000.0,
    "EBIT": 8202200000.0,
-   "EBITDA": 8997300000.0,
    "Gross Profit": 20394200000.0,
    "Interest Expense": 228700000.0,
    "Interest Expense Non Operating": 228700000.0,
@@ -1162,7 +1160,7 @@
    "Tax Provision": 2039700000.0,
    "Tax Rate For Calcs": 0.25581,
    "Total Expenses": 42037700000.0,
-   "Total Revenue": 49643700000.0
+   "Total Revenue": 49999700000.0
   },
   "2026-09-30": {
    "Basic Average Shares": 240885399.0,
@@ -1174,7 +1172,6 @@
    "Diluted EPS": 29.93,
    "Diluted NI Availto Com Stockholders": 7209700000.0,
    "EBIT": 10131300000.0,
-   "EBITDA": 10917000000.0,
    "Gross Profit": 21632300000.0,
    "Interest Expense": 357600000.0,
    "Interest Expense Non Operating": 357600000.0,
@@ -1202,7 +1199,7 @@
    "Tax Provision": 2513800000.0,
    "Tax Rate For Calcs": 0.2572,
    "Total Expenses": 45984900000.0,
-   "Total Revenue": 55415700000.0
+   "Total Revenue": 55977900000.0
   }
  },
  "symbol": "BRITANNIA.NS",

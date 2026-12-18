@@ -526,9 +526,10 @@
    "Taxes Refund Paid": -13584900000.0
   }
  },
- "fetched_utc": "2026-11-25T21:56:06Z",
+ "fetched_utc": "2026-12-18T17:49:09Z",
  "income": {
   "2022-03-31": {
+   "Dividend Per Share": 21.0,
    "Rent And Landing Fees": 281100000.0,
    "Rent Expense Supplemental": 281100000.0
   },
@@ -543,7 +544,6 @@
    "Diluted EPS": 106.38,
    "Diluted NI Availto Com Stockholders": 29139400000.0,
    "EBIT": 38276500000.0,
-   "EBITDA": 43538600000.0,
    "General And Administrative Expense": 1001000000.0,
    "Gross Profit": 57017500000.0,
    "Interest Expense": 280200000.0,
@@ -579,7 +579,7 @@
    "Tax Provision": 8856900000.0,
    "Tax Rate For Calcs": 0.233099,
    "Total Expenses": 112106400000.0,
-   "Total Revenue": 141759000000.0,
+   "Total Revenue": 144421800000.0,
    "Total Unusual Items": 3008100000.0,
    "Total Unusual Items Excluding Goodwill": 3008100000.0
   },
@@ -593,8 +593,8 @@
    "Diluted Average Shares": 274189231.0,
    "Diluted EPS": 145.92,
    "Diluted NI Availto Com Stockholders": 40010100000.0,
+   "Dividend Per Share": 51.0,
    "EBIT": 52529000000.0,
-   "EBITDA": 58505000000.0,
    "General And Administrative Expense": 1332000000.0,
    "Gross Profit": 70142300000.0,
    "Interest Expense": 508800000.0,
@@ -632,7 +632,7 @@
    "Tax Provision": 12010100000.0,
    "Tax Rate For Calcs": 0.230874,
    "Total Expenses": 124364700000.0,
-   "Total Revenue": 162340200000.0,
+   "Total Revenue": 165357800000.0,
    "Total Unusual Items": 7190400000.0,
    "Total Unusual Items Excluding Goodwill": 7190400000.0
   },
@@ -646,8 +646,8 @@
    "Diluted Average Shares": 274662263.0,
    "Diluted EPS": 172.37,
    "Diluted NI Availto Com Stockholders": 47344400000.0,
+   "Dividend Per Share": 70.0,
    "EBIT": 59874100000.0,
-   "EBITDA": 67167400000.0,
    "General And Administrative Expense": 1741100000.0,
    "Gross Profit": 79545700000.0,
    "Interest Expense": 543400000.0,
@@ -685,7 +685,7 @@
    "Tax Provision": 11986300000.0,
    "Tax Rate For Calcs": 0.202025,
    "Total Expenses": 145348400000.0,
-   "Total Revenue": 185382100000.0,
+   "Total Revenue": 188703500000.0,
    "Total Unusual Items": 8556000000.0,
    "Total Unusual Items Excluding Goodwill": 8556000000.0
   },
@@ -699,8 +699,8 @@
    "Diluted Average Shares": 274763316.0,
    "Diluted EPS": 200.73,
    "Diluted NI Availto Com Stockholders": 55152300000.0,
+   "Dividend Per Share": 82.0,
    "EBIT": 71735900000.0,
-   "EBITDA": 80139600000.0,
    "General And Administrative Expense": 1678400000.0,
    "Gross Profit": 95619000000.0,
    "Interest Expense": 715300000.0,
@@ -738,18 +738,18 @@
    "Tax Provision": 15868300000.0,
    "Tax Rate For Calcs": 0.223432,
    "Total Expenses": 180215700000.0,
-   "Total Revenue": 229775700000.0,
+   "Total Revenue": 234075600000.0,
    "Total Unusual Items": 6911700000.0,
    "Total Unusual Items Excluding Goodwill": 6911700000.0
   }
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 8336.0,
+  "currentPrice": 8411.0,
   "financialCurrency": "INR",
   "industry": "Auto Manufacturers",
   "longName": "Eicher Motors Limited",
-  "previousClose": 8172.5,
+  "previousClose": 8356.0,
   "sector": "Consumer Cyclical",
   "sharesOutstanding": 274547616,
   "trailingEps": 217.45
@@ -1040,7 +1040,6 @@
    "Diluted EPS": 49.85,
    "Diluted NI Availto Com Stockholders": 13694500000.0,
    "EBIT": 17981700000.0,
-   "EBITDA": 19977300000.0,
    "Gross Profit": 25964400000.0,
    "Interest Expense": 191600000.0,
    "Interest Expense Non Operating": 191600000.0,
@@ -1069,7 +1068,7 @@
    "Tax Provision": 4095600000.0,
    "Tax Rate For Calcs": 0.230218,
    "Total Expenses": 47588500000.0,
-   "Total Revenue": 60711900000.0,
+   "Total Revenue": 61715900000.0,
    "Total Unusual Items": 0.0,
    "Total Unusual Items Excluding Goodwill": 0.0
   },
@@ -1083,7 +1082,6 @@
    "Diluted EPS": 51.7,
    "Diluted NI Availto Com Stockholders": 14206100000.0,
    "EBIT": 18104700000.0,
-   "EBITDA": 20215700000.0,
    "Gross Profit": 26016400000.0,
    "Interest Expense": 172700000.0,
    "Interest Expense Non Operating": 172700000.0,
@@ -1113,7 +1111,7 @@
    "Tax Provision": 3725900000.0,
    "Tax Rate For Calcs": 0.207779,
    "Total Expenses": 46542100000.0,
-   "Total Revenue": 59998300000.0,
+   "Total Revenue": 61140400000.0,
    "Total Unusual Items": -554500000.0,
    "Total Unusual Items Excluding Goodwill": -554500000.0
   },
@@ -1127,7 +1125,6 @@
    "Diluted EPS": 55.3,
    "Diluted NI Availto Com Stockholders": 15199500000.0,
    "EBIT": 19570600000.0,
-   "EBITDA": 21887100000.0,
    "Gross Profit": 25788100000.0,
    "Interest Expense": 202000000.0,
    "Interest Expense Non Operating": 202000000.0,
@@ -1156,7 +1153,7 @@
    "Tax Provision": 4169100000.0,
    "Tax Rate For Calcs": 0.21525,
    "Total Expenses": 46789100000.0,
-   "Total Revenue": 59609300000.0,
+   "Total Revenue": 60800900000.0,
    "Total Unusual Items": 0.0,
    "Total Unusual Items Excluding Goodwill": 0.0
   },
@@ -1170,7 +1167,6 @@
    "Diluted EPS": 53.3,
    "Diluted NI Availto Com Stockholders": 14625100000.0,
    "EBIT": 19468800000.0,
-   "EBITDA": 22244300000.0,
    "Gross Profit": 26091600000.0,
    "Interest Expense": 216500000.0,
    "Interest Expense Non Operating": 216500000.0,
@@ -1198,7 +1194,7 @@
    "Tax Provision": 4627200000.0,
    "Tax Rate For Calcs": 0.240345,
    "Total Expenses": 51756700000.0,
-   "Total Revenue": 64887400000.0
+   "Total Revenue": 66324200000.0
   },
   "2026-09-30": {
    "Basic Average Shares": 274536730.0,
@@ -1210,7 +1206,6 @@
    "Diluted EPS": 57.23,
    "Diluted NI Availto Com Stockholders": 15733700000.0,
    "EBIT": 20146600000.0,
-   "EBITDA": 22774600000.0,
    "Gross Profit": 29564200000.0,
    "Interest Expense": 222800000.0,
    "Interest Expense Non Operating": 222800000.0,
@@ -1239,7 +1234,7 @@
    "Tax Provision": 4190100000.0,
    "Tax Rate For Calcs": 0.210306,
    "Total Expenses": 57654200000.0,
-   "Total Revenue": 72621300000.0,
+   "Total Revenue": 74217200000.0,
    "Total Unusual Items": 0.0,
    "Total Unusual Items Excluding Goodwill": 0.0
   }

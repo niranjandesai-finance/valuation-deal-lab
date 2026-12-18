@@ -541,7 +541,7 @@
    "Taxes Refund Paid": -3460000000.0
   }
  },
- "fetched_utc": "2026-11-25T21:56:12Z",
+ "fetched_utc": "2026-12-18T17:49:16Z",
  "income": {
   "2023-03-31": {
    "Basic Average Shares": 36080748.0,
@@ -552,8 +552,8 @@
    "Diluted Average Shares": 36080748.0,
    "Diluted EPS": 352.18,
    "Diluted NI Availto Com Stockholders": 12707000000.0,
+   "Dividend Per Share": 100.0,
    "EBIT": 17546200000.0,
-   "EBITDA": 34152900000.0,
    "General And Administrative Expense": 976700000.0,
    "Gross Profit": 91258600000.0,
    "Interest Expense": 2595800000.0,
@@ -589,7 +589,7 @@
    "Tax Rate For Calcs": 0.1511,
    "Total Expenses": 161460200000.0,
    "Total Other Finance Cost": 32900000.0,
-   "Total Revenue": 174410400000.0,
+   "Total Revenue": 178523300000.0,
    "Total Unusual Items": 1434000000.0,
    "Total Unusual Items Excluding Goodwill": 1434000000.0,
    "Write Off": 104700000.0
@@ -603,8 +603,8 @@
    "Diluted Average Shares": 36080748.0,
    "Diluted EPS": 663.98,
    "Diluted NI Availto Com Stockholders": 23957000000.0,
+   "Dividend Per Share": 105.0,
    "EBIT": 32141400000.0,
-   "EBITDA": 51114600000.0,
    "General And Administrative Expense": 1285600000.0,
    "Gross Profit": 114007200000.0,
    "Interest Expense": 2549400000.0,
@@ -640,7 +640,7 @@
    "Tax Rate For Calcs": 0.190268,
    "Total Expenses": 175011100000.0,
    "Total Other Finance Cost": 34000000.0,
-   "Total Revenue": 200916600000.0,
+   "Total Revenue": 204038000000.0,
    "Total Unusual Items": 3486100000.0,
    "Total Unusual Items Excluding Goodwill": 3486100000.0,
    "Write Off": 17100000.0
@@ -654,8 +654,8 @@
    "Diluted Average Shares": 36080748.0,
    "Diluted EPS": 311.18,
    "Diluted NI Availto Com Stockholders": 11227700000.0,
+   "Dividend Per Share": 110.0,
    "EBIT": 15126800000.0,
-   "EBITDA": 45194600000.0,
    "General And Administrative Expense": 1093300000.0,
    "Gross Profit": 113702400000.0,
    "Interest Expense": 2011700000.0,
@@ -691,7 +691,7 @@
    "Tax Rate For Calcs": 0.143125,
    "Total Expenses": 180714800000.0,
    "Total Other Finance Cost": 37900000.0,
-   "Total Revenue": 189764500000.0,
+   "Total Revenue": 192828300000.0,
    "Total Unusual Items": 4218300000.0,
    "Total Unusual Items Excluding Goodwill": 4218300000.0,
    "Write Off": 10100000.0
@@ -705,8 +705,8 @@
    "Diluted Average Shares": 36080748.0,
    "Diluted EPS": 483.24,
    "Diluted NI Availto Com Stockholders": 17435600000.0,
+   "Dividend Per Share": 150.0,
    "EBIT": 24995200000.0,
-   "EBITDA": 52934800000.0,
    "General And Administrative Expense": 988300000.0,
    "Gross Profit": 127350400000.0,
    "Interest Expense": 2065100000.0,
@@ -742,7 +742,7 @@
    "Tax Rate For Calcs": 0.237395,
    "Total Expenses": 187310300000.0,
    "Total Other Finance Cost": 52100000.0,
-   "Total Revenue": 205878300000.0,
+   "Total Revenue": 209434700000.0,
    "Total Unusual Items": 3722300000.0,
    "Total Unusual Items Excluding Goodwill": 3722300000.0,
    "Write Off": 420400000.0
@@ -750,14 +750,14 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 25245.0,
+  "currentPrice": 23410.0,
   "financialCurrency": "INR",
   "industry": "Building Materials",
   "longName": "Shree Cement Limited",
-  "previousClose": 25150.0,
+  "previousClose": 23335.0,
   "sector": "Basic Materials",
   "sharesOutstanding": 36080748,
-  "trailingEps": 438.84
+  "trailingEps": 438.86
  },
  "q_balance": {
   "2025-03-31": {
@@ -984,16 +984,11 @@
  },
  "q_income": {
   "2025-06-30": {
-   "Basic Average Shares": 36080171.0,
-   "Basic EPS": 178.12,
    "Cost Of Revenue": 17476400000.0,
    "Depreciation And Amortization In Income Statement": 6538100000.0,
    "Depreciation Income Statement": 6538100000.0,
-   "Diluted Average Shares": 36080171.0,
-   "Diluted EPS": 178.12,
    "Diluted NI Availto Com Stockholders": 6426600000.0,
    "EBIT": 9140200000.0,
-   "EBITDA": 15678300000.0,
    "Gross Profit": 35332400000.0,
    "Interest Expense": 455300000.0,
    "Interest Expense Non Operating": 455300000.0,
@@ -1022,8 +1017,14 @@
    "Tax Effect Of Unusual Items": 0.0,
    "Tax Provision": 2248300000.0,
    "Tax Rate For Calcs": 0.258875,
-   "Total Expenses": 46020900000.0,
-   "Total Revenue": 52808800000.0
+   "Total Expenses": 46020900000.0
+  },
+  "2025-09-30": {
+   "Basic Average Shares": 36083041.0,
+   "Basic EPS": 85.5,
+   "Diluted Average Shares": 36083041.0,
+   "Diluted EPS": 85.5,
+   "Total Revenue": 47610700000.0
   },
   "2025-12-31": {
    "Basic Average Shares": 36079545.0,
@@ -1035,7 +1036,6 @@
    "Diluted EPS": 73.92,
    "Diluted NI Availto Com Stockholders": 2667000000.0,
    "EBIT": 3830000000.0,
-   "EBITDA": 10928300000.0,
    "Gross Profit": 31551900000.0,
    "Interest Expense": 590400000.0,
    "Interest Expense Non Operating": 590400000.0,
@@ -1077,7 +1077,6 @@
    "Diluted EPS": 145.7,
    "Diluted NI Availto Com Stockholders": 5256900000.0,
    "EBIT": 7226900000.0,
-   "EBITDA": 14851500000.0,
    "Gross Profit": 40088700000.0,
    "Interest Expense": 557500000.0,
    "Interest Expense Non Operating": 557500000.0,
@@ -1119,7 +1118,6 @@
    "Diluted EPS": 146.67,
    "Diluted NI Availto Com Stockholders": 5291900000.0,
    "EBIT": 7979500000.0,
-   "EBITDA": 14839100000.0,
    "Gross Profit": 39593500000.0,
    "Interest Expense": 568600000.0,
    "Interest Expense Non Operating": 568600000.0,
@@ -1161,7 +1159,6 @@
    "Diluted EPS": 72.56,
    "Diluted NI Availto Com Stockholders": 2618200000.0,
    "EBIT": 4259100000.0,
-   "EBITDA": 11287400000.0,
    "Gross Profit": 34245600000.0,
    "Interest Expense": 586700000.0,
    "Interest Expense Non Operating": 586700000.0,

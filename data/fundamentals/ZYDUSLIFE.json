@@ -583,7 +583,7 @@
    "Taxes Refund Paid": -15910000000.0
   }
  },
- "fetched_utc": "2026-11-25T21:55:59Z",
+ "fetched_utc": "2026-12-18T17:49:01Z",
  "income": {
   "2022-03-31": {
    "Impairment Of Capital Assets": 0.0,
@@ -600,8 +600,8 @@
    "Diluted Average Shares": 1015649871.0,
    "Diluted EPS": 19.3,
    "Diluted NI Availto Com Stockholders": 19603000000.0,
+   "Dividend Per Share": 6.0,
    "EBIT": 27152000000.0,
-   "EBITDA": 34379000000.0,
    "General And Administrative Expense": 5829000000.0,
    "Gross Profit": 103189000000.0,
    "Interest Expense": 1255000000.0,
@@ -642,7 +642,7 @@
    "Tax Rate For Calcs": 0.226976,
    "Total Expenses": 140250000000.0,
    "Total Other Finance Cost": 43000000.0,
-   "Total Revenue": 168778000000.0,
+   "Total Revenue": 172374000000.0,
    "Total Unusual Items": 961000000.0,
    "Total Unusual Items Excluding Goodwill": -4980000000.0,
    "Write Off": 21000000.0
@@ -657,8 +657,8 @@
    "Diluted Average Shares": 1011926837.0,
    "Diluted EPS": 38.14,
    "Diluted NI Availto Com Stockholders": 38595000000.0,
+   "Dividend Per Share": 3.0,
    "EBIT": 48529000000.0,
-   "EBITDA": 56170000000.0,
    "General And Administrative Expense": 5176000000.0,
    "Gross Profit": 125211000000.0,
    "Impairment Of Capital Assets": 0.0,
@@ -700,7 +700,7 @@
    "Tax Rate For Calcs": 0.203269,
    "Total Expenses": 144823000000.0,
    "Total Other Finance Cost": 52000000.0,
-   "Total Revenue": 190215000000.0,
+   "Total Revenue": 195474000000.0,
    "Total Unusual Items": 1061000000.0,
    "Total Unusual Items Excluding Goodwill": 1061000000.0,
    "Write Off": 3000000.0
@@ -715,8 +715,8 @@
    "Diluted Average Shares": 1006233990.0,
    "Diluted EPS": 44.97,
    "Diluted NI Availto Com Stockholders": 45255000000.0,
+   "Dividend Per Share": 11.0,
    "EBIT": 61202000000.0,
-   "EBITDA": 70360000000.0,
    "General And Administrative Expense": 8135000000.0,
    "Gross Profit": 159074000000.0,
    "Impairment Of Capital Assets": 846000000.0,
@@ -758,7 +758,7 @@
    "Tax Rate For Calcs": 0.234274,
    "Total Expenses": 165945000000.0,
    "Total Other Finance Cost": 58000000.0,
-   "Total Revenue": 225738000000.0,
+   "Total Revenue": 232415000000.0,
    "Total Unusual Items": -768000000.0,
    "Total Unusual Items Excluding Goodwill": -2118000000.0,
    "Write Off": 150000000.0
@@ -773,8 +773,8 @@
    "Diluted Average Shares": 1006233990.0,
    "Diluted EPS": 50.09,
    "Diluted NI Availto Com Stockholders": 50400000000.0,
+   "Dividend Per Share": 1.0,
    "EBIT": 69861000000.0,
-   "EBITDA": 83941000000.0,
    "General And Administrative Expense": 7152000000.0,
    "Gross Profit": 190605000000.0,
    "Impairment Of Capital Assets": 0.0,
@@ -815,18 +815,18 @@
    "Tax Rate For Calcs": 0.240851,
    "Total Expenses": 209331000000.0,
    "Total Other Finance Cost": 109000000.0,
-   "Total Revenue": 267197000000.0,
+   "Total Revenue": 271484000000.0,
    "Total Unusual Items": -5098000000.0,
    "Total Unusual Items Excluding Goodwill": -5098000000.0
   }
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 1236.0,
+  "currentPrice": 1339.3,
   "financialCurrency": "INR",
   "industry": "Drug Manufacturers - Specialty & Generic",
   "longName": "Zydus Lifesciences Limited",
-  "previousClose": 1199.5,
+  "previousClose": 1333.5,
   "sector": "Healthcare",
   "sharesOutstanding": 997503832,
   "trailingEps": 41.85
@@ -1082,7 +1082,6 @@
    "Otherunder Preferred Stock Dividend": 0.0,
    "Reconciled Cost Of Revenue": 17895000000.0,
    "Special Income Charges": 0.0,
-   "Total Revenue": 64670000000.0,
    "Total Unusual Items": 0.0,
    "Total Unusual Items Excluding Goodwill": 0.0
   },
@@ -1095,7 +1094,6 @@
    "Diluted EPS": 12.53,
    "Diluted NI Availto Com Stockholders": 12609000000.0,
    "EBIT": 17955000000.0,
-   "EBITDA": 20958000000.0,
    "Net Income": 12609000000.0,
    "Net Income Common Stockholders": 12609000000.0,
    "Net Income Continuous Operations": 12409000000.0,
@@ -1111,7 +1109,8 @@
    "Tax Effect Of Unusual Items": -91505489.316492,
    "Tax Provision": 4533000000.0,
    "Tax Rate For Calcs": 0.26756,
-   "Total Expenses": 47365000000.0
+   "Total Expenses": 47365000000.0,
+   "Total Revenue": 61232000000.0
   },
   "2025-12-31": {
    "Basic Average Shares": 1005888031.0,
@@ -1123,7 +1122,6 @@
    "Diluted EPS": 10.36,
    "Diluted NI Availto Com Stockholders": 10421000000.0,
    "EBIT": 14833000000.0,
-   "EBITDA": 18429000000.0,
    "Gross Profit": 49441000000.0,
    "Impairment Of Capital Assets": 0.0,
    "Interest Expense": 1299000000.0,
@@ -1156,7 +1154,7 @@
    "Tax Provision": 3883000000.0,
    "Tax Rate For Calcs": 0.286907,
    "Total Expenses": 54880000000.0,
-   "Total Revenue": 67804000000.0,
+   "Total Revenue": 68645000000.0,
    "Total Unusual Items": -849000000.0,
    "Total Unusual Items Excluding Goodwill": -849000000.0
   },
@@ -1170,7 +1168,6 @@
    "Diluted EPS": 12.65,
    "Diluted NI Availto Com Stockholders": 12725000000.0,
    "EBIT": 17827000000.0,
-   "EBITDA": 22911000000.0,
    "Gross Profit": 54581000000.0,
    "Interest Expense": 1230000000.0,
    "Interest Expense Non Operating": 1230000000.0,
@@ -1200,7 +1197,7 @@
    "Tax Provision": 3184000000.0,
    "Tax Rate For Calcs": 0.191842,
    "Total Expenses": 60333000000.0,
-   "Total Revenue": 74344000000.0,
+   "Total Revenue": 75870000000.0,
    "Total Unusual Items": -3975000000.0,
    "Total Unusual Items Excluding Goodwill": -3975000000.0
   },
@@ -1214,7 +1211,6 @@
    "Diluted EPS": 9.35,
    "Diluted NI Availto Com Stockholders": 9398000000.0,
    "EBIT": 14626000000.0,
-   "EBITDA": 20173000000.0,
    "Gross Profit": 55622000000.0,
    "Interest Expense": 1560000000.0,
    "Interest Expense Non Operating": 1560000000.0,
@@ -1245,7 +1241,7 @@
    "Tax Provision": 3542000000.0,
    "Tax Rate For Calcs": 0.271085,
    "Total Expenses": 64842000000.0,
-   "Total Revenue": 78020000000.0,
+   "Total Revenue": 80170000000.0,
    "Total Unusual Items": -182000000.0,
    "Total Unusual Items Excluding Goodwill": -182000000.0
   },
@@ -1259,7 +1255,6 @@
    "Diluted EPS": 9.28,
    "Diluted NI Availto Com Stockholders": 9255000000.0,
    "EBIT": 14487000000.0,
-   "EBITDA": 20532000000.0,
    "Gross Profit": 56000000000.0,
    "Interest Expense": 1870000000.0,
    "Interest Expense Non Operating": 1870000000.0,
@@ -1290,7 +1285,7 @@
    "Tax Provision": 3340000000.0,
    "Tax Rate For Calcs": 0.264722,
    "Total Expenses": 66010000000.0,
-   "Total Revenue": 77544000000.0,
+   "Total Revenue": 79096000000.0,
    "Total Unusual Items": 13000000.0,
    "Total Unusual Items Excluding Goodwill": 13000000.0
   }
