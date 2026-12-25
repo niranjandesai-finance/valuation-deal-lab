@@ -523,7 +523,7 @@
    "Taxes Refund Paid": -143840000000.0
   }
  },
- "fetched_utc": "2026-12-18T17:48:30Z",
+ "fetched_utc": "2026-12-25T18:55:53Z",
  "income": {
   "2023-03-31": {
    "Basic Average Shares": 3659051373.0,
@@ -726,13 +726,13 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 2540.0,
+  "currentPrice": 2474.9,
   "financialCurrency": "INR",
   "industry": "Information Technology Services",
   "longName": "Tata Consultancy Services Limited",
-  "previousClose": 2495.0,
+  "previousClose": 2500.0,
   "sector": "Technology",
-  "sharesOutstanding": null,
+  "sharesOutstanding": 3618087518,
   "trailingEps": 142.66
  },
  "q_balance": {

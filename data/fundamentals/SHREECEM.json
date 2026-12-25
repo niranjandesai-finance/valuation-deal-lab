@@ -541,7 +541,7 @@
    "Taxes Refund Paid": -3460000000.0
   }
  },
- "fetched_utc": "2026-12-18T17:49:16Z",
+ "fetched_utc": "2026-12-25T18:56:28Z",
  "income": {
   "2023-03-31": {
    "Basic Average Shares": 36080748.0,
@@ -750,14 +750,14 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 23410.0,
+  "currentPrice": 21995.0,
   "financialCurrency": "INR",
   "industry": "Building Materials",
   "longName": "Shree Cement Limited",
-  "previousClose": 23335.0,
+  "previousClose": 22280.0,
   "sector": "Basic Materials",
   "sharesOutstanding": 36080748,
-  "trailingEps": 438.86
+  "trailingEps": 438.84
  },
  "q_balance": {
   "2025-03-31": {

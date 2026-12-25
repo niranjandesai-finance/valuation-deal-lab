@@ -315,6 +315,7 @@
    "Long Term Debt": 31880000000.0,
    "Long Term Debt And Capital Lease Obligation": 38563000000.0,
    "Long Term Equity Investment": 11666000000.0,
+   "Long Term Provisions": 4453000000.0,
    "Machinery Furniture Equipment": 107232000000.0,
    "Minority Interest": 24708000000.0,
    "Net Debt": 109143000000.0,
@@ -583,7 +584,7 @@
    "Taxes Refund Paid": -15910000000.0
   }
  },
- "fetched_utc": "2026-12-18T17:49:01Z",
+ "fetched_utc": "2026-12-25T18:56:18Z",
  "income": {
   "2022-03-31": {
    "Impairment Of Capital Assets": 0.0,
@@ -822,14 +823,14 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 1339.3,
+  "currentPrice": 1310.2,
   "financialCurrency": "INR",
   "industry": "Drug Manufacturers - Specialty & Generic",
   "longName": "Zydus Lifesciences Limited",
-  "previousClose": 1333.5,
+  "previousClose": 1331.5,
   "sector": "Healthcare",
   "sharesOutstanding": 997503832,
-  "trailingEps": 41.85
+  "trailingEps": 41.93
  },
  "q_balance": {
   "2025-03-31": {

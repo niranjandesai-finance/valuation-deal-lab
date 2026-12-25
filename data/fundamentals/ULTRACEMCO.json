@@ -581,7 +581,7 @@
    "Taxes Refund Paid": -13006900000.0
   }
  },
- "fetched_utc": "2026-12-18T17:49:13Z",
+ "fetched_utc": "2026-12-25T18:56:27Z",
  "income": {
   "2022-03-31": {
    "Net Income Discontinuous Operations": 1599200000.0,
@@ -810,11 +810,11 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 12119.0,
+  "currentPrice": 11797.0,
   "financialCurrency": "INR",
   "industry": "Building Materials",
   "longName": "UltraTech Cement Limited",
-  "previousClose": 12050.0,
+  "previousClose": 11930.0,
   "sector": "Basic Materials",
   "sharesOutstanding": 294064622,
   "trailingEps": 295.72

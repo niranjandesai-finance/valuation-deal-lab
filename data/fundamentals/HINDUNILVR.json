@@ -544,7 +544,7 @@
    "Taxes Refund Paid": -48400000000.0
   }
  },
- "fetched_utc": "2026-12-18T17:48:41Z",
+ "fetched_utc": "2026-12-25T18:56:02Z",
  "income": {
   "2022-03-31": {
    "Net Income Discontinuous Operations": 30000000.0,
@@ -768,11 +768,11 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 2177.6,
+  "currentPrice": 2125.0,
   "financialCurrency": "INR",
   "industry": "Household & Personal Products",
   "longName": "Hindustan Unilever Limited",
-  "previousClose": 2167.0,
+  "previousClose": 2189.0,
   "sector": "Consumer Defensive",
   "sharesOutstanding": 2349591262,
   "trailingEps": 45.04

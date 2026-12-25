@@ -525,6 +525,7 @@
    "Gain Loss On Sale Of Business": -279400000.0,
    "Gain Loss On Sale Of PPE": -42700000.0,
    "Interest Paid Cff": -3996300000.0,
+   "Interest Received Cfi": 2168700000.0,
    "Investing Cash Flow": -38645900000.0,
    "Issuance Of Capital Stock": 164600000.0,
    "Issuance Of Debt": 0.0,
@@ -555,7 +556,7 @@
    "Taxes Refund Paid": -12673500000.0
   }
  },
- "fetched_utc": "2026-12-18T17:48:59Z",
+ "fetched_utc": "2026-12-25T18:56:16Z",
  "income": {
   "2022-03-31": {
    "Dividend Per Share": 6.5
@@ -777,14 +778,14 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 2285.0,
+  "currentPrice": 2122.8,
   "financialCurrency": "INR",
   "industry": "Drug Manufacturers - Specialty & Generic",
   "longName": "Lupin Limited",
-  "previousClose": 2202.1,
+  "previousClose": 2153.3,
   "sector": "Healthcare",
   "sharesOutstanding": 457342662,
-  "trailingEps": 113.48
+  "trailingEps": 117.75
  },
  "q_balance": {
   "2025-03-31": {

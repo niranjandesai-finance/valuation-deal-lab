@@ -573,7 +573,7 @@
    "Taxes Refund Paid": -40760000000.0
   }
  },
- "fetched_utc": "2026-12-18T17:48:34Z",
+ "fetched_utc": "2026-12-25T18:55:57Z",
  "income": {
   "2022-03-31": {
    "Research And Development": 205000000.0,
@@ -782,11 +782,11 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 1446.1,
+  "currentPrice": 1394.0,
   "financialCurrency": "USD",
   "industry": "Information Technology Services",
   "longName": "HCL Technologies Limited",
-  "previousClose": 1433.5,
+  "previousClose": 1425.0,
   "sector": "Technology",
   "sharesOutstanding": 2706625485,
   "trailingEps": 67.59

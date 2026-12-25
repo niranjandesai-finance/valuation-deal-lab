@@ -542,7 +542,7 @@
    "Taxes Refund Paid": -2088300000.0
   }
  },
- "fetched_utc": "2026-12-18T17:49:22Z",
+ "fetched_utc": "2026-12-25T18:56:34Z",
  "income": {
   "2022-03-31": {
    "Dividend Per Share": 15.0
@@ -767,14 +767,14 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 5027.5,
+  "currentPrice": 4989.5,
   "financialCurrency": "INR",
   "industry": "Building Materials",
   "longName": "J.K. Cement Limited",
-  "previousClose": 5042.5,
+  "previousClose": 5013.5,
   "sector": "Basic Materials",
   "sharesOutstanding": 77268251,
-  "trailingEps": 124.43
+  "trailingEps": 123.98
  },
  "q_balance": {
   "2025-03-31": {

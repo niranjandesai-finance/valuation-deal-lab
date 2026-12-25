@@ -562,7 +562,7 @@
    "Taxes Refund Paid": -990000000.0
   }
  },
- "fetched_utc": "2026-12-18T17:49:20Z",
+ "fetched_utc": "2026-12-25T18:56:32Z",
  "income": {
   "2023-03-31": {
    "Amortization": 3400000000.0,
@@ -787,13 +787,13 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 1303.8,
+  "currentPrice": 1304.9,
   "financialCurrency": "INR",
   "industry": "Building Materials",
   "longName": "Dalmia Bharat Limited",
-  "previousClose": 1331.2,
+  "previousClose": 1309.7,
   "sector": "Basic Materials",
-  "sharesOutstanding": 186727453,
+  "sharesOutstanding": 186656453,
   "trailingEps": 26.11
  },
  "q_balance": {

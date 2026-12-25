@@ -560,7 +560,7 @@
    "Taxes Refund Paid": -34295400000.0
   }
  },
- "fetched_utc": "2026-12-18T17:49:06Z",
+ "fetched_utc": "2026-12-25T18:56:21Z",
  "income": {
   "2023-03-31": {
    "Amortization": 303500000.0,
@@ -780,13 +780,13 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 10351.0,
+  "currentPrice": 10385.0,
   "financialCurrency": "INR",
   "industry": "Auto Manufacturers",
   "longName": "Bajaj Auto Limited",
-  "previousClose": 10311.0,
+  "previousClose": 10350.0,
   "sector": "Consumer Cyclical",
-  "sharesOutstanding": 274803838,
+  "sharesOutstanding": 274577733,
   "trailingEps": 468.8
  },
  "q_balance": {

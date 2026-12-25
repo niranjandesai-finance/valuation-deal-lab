@@ -554,7 +554,7 @@
    "Taxes Refund Paid": -16502000000.0
   }
  },
- "fetched_utc": "2026-12-18T17:48:39Z",
+ "fetched_utc": "2026-12-25T18:56:00Z",
  "income": {
   "2022-03-31": {
    "Total Other Finance Cost": 215000000.0
@@ -777,14 +777,14 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 960.8,
+  "currentPrice": 890.7,
   "financialCurrency": "INR",
   "industry": "Information Technology Services",
   "longName": "Tech Mahindra Limited",
-  "previousClose": 931.5,
+  "previousClose": 924.1,
   "sector": "Technology",
   "sharesOutstanding": 1867075083,
-  "trailingEps": 31.11
+  "trailingEps": 30.96
  },
  "q_balance": {
   "2025-03-31": {

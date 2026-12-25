@@ -541,7 +541,7 @@
    "Taxes Refund Paid": -5650000000.0
   }
  },
- "fetched_utc": "2026-12-18T17:48:50Z",
+ "fetched_utc": "2026-12-25T18:56:09Z",
  "income": {
   "2022-03-31": {
    "Impairment Of Capital Assets": 0.0,
@@ -762,14 +762,14 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 972.0,
+  "currentPrice": 950.0,
   "financialCurrency": "INR",
   "industry": "Household & Personal Products",
   "longName": "Marico Limited",
-  "previousClose": 957.35,
+  "previousClose": 961.15,
   "sector": "Consumer Defensive",
   "sharesOutstanding": 1298087704,
-  "trailingEps": 15.58
+  "trailingEps": 15.56
  },
  "q_balance": {
   "2025-03-31": {
