@@ -523,7 +523,7 @@
    "Taxes Refund Paid": -143840000000.0
   }
  },
- "fetched_utc": "2026-12-25T18:55:53Z",
+ "fetched_utc": "2027-01-01T20:16:08Z",
  "income": {
   "2023-03-31": {
    "Basic Average Shares": 3659051373.0,
@@ -726,43 +726,16 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 2474.9,
+  "currentPrice": 2506.0,
   "financialCurrency": "INR",
   "industry": "Information Technology Services",
   "longName": "Tata Consultancy Services Limited",
-  "previousClose": 2500.0,
+  "previousClose": 2518.9,
   "sector": "Technology",
-  "sharesOutstanding": 3618087518,
+  "sharesOutstanding": null,
   "trailingEps": 142.66
  },
  "q_balance": {
-  "2025-03-31": {
-   "Accumulated Depreciation": -262990000000.0,
-   "Additional Paid In Capital": 4440000000.0,
-   "Allowance For Doubtful Accounts Receivable": -6050000000.0,
-   "Buildings And Improvements": 196810000000.0,
-   "Cash Equivalents": 49070000000.0,
-   "Cash Financial": 34240000000.0,
-   "Current Deferred Assets": 23170000000.0,
-   "Dividends Payable": 600000000.0,
-   "Financial Assets": 0.0,
-   "Finished Goods": 10000000.0,
-   "Gross Accounts Receivable": 507470000000.0,
-   "Hedging Assets Current": 4380000000.0,
-   "Land And Improvements": 28730000000.0,
-   "Machinery Furniture Equipment": 216380000000.0,
-   "Non Current Deferred Assets": 2970000000.0,
-   "Non Current Prepaid Assets": 34520000000.0,
-   "Other Equity Interest": 943940000000.0,
-   "Other Payable": 7210000000.0,
-   "Preferred Securities Outside Stock Equity": 0.0,
-   "Prepaid Assets": 46920000000.0,
-   "Properties": 0.0,
-   "Raw Materials": 200000000.0,
-   "Restricted Cash": 52120000000.0,
-   "Retained Earnings": 887770000000.0,
-   "Tradeand Other Payables Non Current": 600000000.0
-  },
   "2025-06-30": {
    "Accounts Payable": 147330000000.0,
    "Accounts Receivable": 529870000000.0,
@@ -1139,9 +1112,6 @@
   }
  },
  "q_income": {
-  "2025-03-31": {
-   "Dividend Per Share": 30.0
-  },
   "2025-06-30": {
    "Cost Of Revenue": 352990000000.0,
    "Depreciation And Amortization In Income Statement": 13610000000.0,

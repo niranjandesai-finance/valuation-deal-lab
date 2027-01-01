@@ -65,7 +65,6 @@
    "Non Current Accounts Receivable": 17549000000.0,
    "Non Current Deferred Assets": 5297000000.0,
    "Non Current Deferred Liabilities": 15153000000.0,
-   "Non Current Deferred Taxes Assets": 2100000000.0,
    "Non Current Deferred Taxes Liabilities": 15153000000.0,
    "Non Current Prepaid Assets": 6941000000.0,
    "Ordinary Shares Number": 10956043810.0,
@@ -164,7 +163,6 @@
    "Non Current Deferred Assets": 4346000000.0,
    "Non Current Deferred Liabilities": 17524000000.0,
    "Non Current Deferred Revenue": 0.0,
-   "Non Current Deferred Taxes Assets": 1817000000.0,
    "Non Current Deferred Taxes Liabilities": 17467000000.0,
    "Non Current Prepaid Assets": 4645000000.0,
    "Ordinary Shares Number": 10438371012.0,
@@ -262,7 +260,6 @@
    "Non Current Deferred Assets": 6216000000.0,
    "Non Current Deferred Liabilities": 17530000000.0,
    "Non Current Deferred Revenue": 1026000000.0,
-   "Non Current Deferred Taxes Assets": 2561000000.0,
    "Non Current Deferred Taxes Liabilities": 16443000000.0,
    "Non Current Prepaid Assets": 4200000000.0,
    "Ordinary Shares Number": 10460230569.0,
@@ -360,7 +357,6 @@
    "Non Current Deferred Assets": 8834000000.0,
    "Non Current Deferred Liabilities": 18019000000.0,
    "Non Current Deferred Revenue": 719000000.0,
-   "Non Current Deferred Taxes Assets": 5242000000.0,
    "Non Current Deferred Taxes Liabilities": 17266000000.0,
    "Non Current Prepaid Assets": 6677000000.0,
    "Ordinary Shares Number": 10476506978.0,
@@ -659,12 +655,11 @@
    "Repayment Of Debt": -271402000000.0,
    "Repurchase Of Capital Stock": 0.0,
    "Sale Of Investment": 816732000000.0,
-   "Sale Of PPE": 758000000.0,
    "Stock Based Compensation": 4465000000.0,
    "Taxes Refund Paid": -26245000000.0
   }
  },
- "fetched_utc": "2026-12-25T18:55:58Z",
+ "fetched_utc": "2027-01-01T20:16:14Z",
  "income": {
   "2022-03-31": {
    "Other Operating Expenses": -2186000000.0
@@ -848,12 +843,10 @@
    "Interest Income Non Operating": 28367000000.0,
    "Minority Interests": -681000000.0,
    "Net Income": 131974000000.0,
-   "Net Income Common Stockholders": 131974000000.0,
    "Net Income Continuous Operations": 132655000000.0,
    "Net Income From Continuing And Discontinued Operation": 131974000000.0,
    "Net Income From Continuing Operation Net Minority Interest": 131974000000.0,
    "Net Income Including Noncontrolling Interests": 132655000000.0,
-   "Net Interest Income": 13790000000.0,
    "Net Non Operating Interest Income Expense": 13790000000.0,
    "Normalized EBITDA": 200189000000.0,
    "Normalized Income": 124134539900.0,
@@ -883,21 +876,16 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 182.13,
+  "currentPrice": 184.0,
   "financialCurrency": "INR",
   "industry": "Information Technology Services",
   "longName": "Wipro Limited",
-  "previousClose": 187.06,
+  "previousClose": 185.26,
   "sector": "Technology",
   "sharesOutstanding": 9894401683,
   "trailingEps": 12.73
  },
  "q_balance": {
-  "2025-03-31": {
-   "Financial Assets": 0.0,
-   "Long Term Debt": 63954000000.0,
-   "Other Non Current Assets": -2000000.0
-  },
   "2025-06-30": {
    "Financial Assets": 2000000.0,
    "Net Debt": 1003000000.0,
@@ -1155,7 +1143,6 @@
    "Non Current Deferred Liabilities": 18019000000.0,
    "Non Current Deferred Revenue": 719000000.0,
    "Non Current Deferred Taxes Assets": 5242000000.0,
-   "Non Current Deferred Taxes Liabilities": 17266000000.0,
    "Non Current Prepaid Assets": 6677000000.0,
    "Ordinary Shares Number": 10476506978.0,
    "Other Current Assets": 204000000.0,
@@ -1390,9 +1377,6 @@
   }
  },
  "q_income": {
-  "2025-03-31": {
-   "Dividend Per Share": 6.0
-  },
   "2025-06-30": {
    "Depreciation Amortization Depletion Income Statement": 6855000000.0,
    "Depreciation And Amortization In Income Statement": 6855000000.0,
@@ -1524,7 +1508,6 @@
    "Normalized Income": 33661449138.74368,
    "Operating Expense": 29083000000.0,
    "Operating Income": 41366000000.0,
-   "Operating Revenue": 242363000000.0,
    "Other Gand A": -20018000000.0,
    "Other Income Expense": 1825000000.0,
    "Pretax Income": 46676000000.0,

@@ -644,7 +644,7 @@
    "Unrealized Gain Loss On Investment Securities": -2359000000.0
   }
  },
- "fetched_utc": "2026-12-25T18:56:13Z",
+ "fetched_utc": "2027-01-01T20:16:31Z",
  "income": {
   "2022-03-31": {
    "Write Off": 7562000000.0
@@ -862,28 +862,16 @@
  },
  "info": {
   "currency": "INR",
-  "currentPrice": 1329.5,
+  "currentPrice": 1313.8,
   "financialCurrency": "INR",
   "industry": "Drug Manufacturers - Specialty & Generic",
   "longName": "Dr. Reddy's Laboratories Limited",
-  "previousClose": 1345.0,
+  "previousClose": 1314.8,
   "sector": "Healthcare",
   "sharesOutstanding": 833692280,
   "trailingEps": 33.59
  },
  "q_balance": {
-  "2025-03-31": {
-   "Accumulated Depreciation": -92619000000.0,
-   "Buildings And Improvements": 34653000000.0,
-   "Cash Equivalents": 2511000000.0,
-   "Cash Financial": 12143000000.0,
-   "Construction In Progress": 24838000000.0,
-   "Gross PPE": 190380000000.0,
-   "Land And Improvements": 4243000000.0,
-   "Long Term Debt": 3800000000.0,
-   "Machinery Furniture Equipment": 126646000000.0,
-   "Properties": 0.0
-  },
   "2025-06-30": {
    "Allowance For Doubtful Accounts Receivable": -1605000000.0,
    "Available For Sale Securities": 5056000000.0,
@@ -1317,16 +1305,6 @@
   }
  },
  "q_income": {
-  "2025-03-31": {
-   "Cost Of Revenue": 28500000000.0,
-   "Depreciation Amortization Depletion Income Statement": 4547000000.0,
-   "Depreciation And Amortization In Income Statement": 4547000000.0,
-   "Gain On Sale Of Ppe": 1067000000.0,
-   "Gain On Sale Of Security": 2444000000.0,
-   "General And Administrative Expense": 14006000000.0,
-   "Other Non Operating Income Expenses": 5221000000.0,
-   "Salaries And Wages": 14006000000.0
-  },
   "2025-06-30": {
    "Amortization": 1858000000.0,
    "Amortization Of Intangibles Income Statement": 1858000000.0,
@@ -1441,7 +1419,6 @@
   "2026-03-31": {
    "Basic Average Shares": 833584906.0,
    "Basic EPS": 2.65,
-   "Cost Of Revenue": 32127000000.0,
    "Depreciation Amortization Depletion Income Statement": 5571000000.0,
    "Depreciation And Amortization In Income Statement": 5571000000.0,
    "Diluted Average Shares": 833584906.0,
